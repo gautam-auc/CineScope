@@ -1,0 +1,48 @@
+.about-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 2rem;
+    background: linear-gradient(to bottom right, hsl(0, 0%, 100%), #ffffff, #5e1014);
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+    font-family: 'Segoe UI', sans-serif;
+    color: #333;
+    line-height: 1.8;
+}
+
+.about-container h1 {
+    font-size: 2.5rem;
+    color: #222;
+    margin-bottom: 1rem;
+}
+
+.about-container p {
+    font-size: 1.1rem;
+    margin-bottom: 1.5rem;
+}
+
+.about-section {
+    margin-bottom: 2rem;
+}
+
+.about-section h2 {
+    font-size: 1.5rem;
+    color: #444;
+    margin-bottom: 0.8rem;
+}
+
+.about-section ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.about-section ul li {
+    padding: 0.4rem 0;
+    font-size: 1rem;
+}
+
+.thank-you {
+    font-style: italic;
+    font-size: 1.1rem;
+    color: #555;
+}

@@ -1,0 +1,200 @@
+.custom-navbar {
+    position: sticky !important;
+    top: 0px;
+    z-index: 1000;
+}
+
+.nav-item .active {
+    color: rgb(181, 243, 59) !important;
+}
+
+/* .nav-item .active-link {
+    color: rgb(222, 29, 29) !important;
+} */
+:root[data-theme='dark'] {
+    --bg: #000000;
+    --text: #fff;
+    --primary: #f44336;
+    --hover: #ff6f61;
+    --input-bg: #1c1c1c;
+    --input-border: #444;
+    --nav-glass: rgba(0, 0, 0, 0.7);
+}
+
+:root[data-theme='light'] {
+    --bg: #f7f7f7;
+    --text: #111;
+    --primary: #d32f2f;
+    --hover: #e57373;
+    --input-bg: #ffffff;
+    --input-border: #ccc;
+    --nav-glass: rgba(255, 255, 255, 0.8);
+}
+
+body {
+    background-color: var(--bg);
+    color: var(--text);
+    transition: background-color 0.4s, color 0.4s;
+}
+
+.custom-navbar {
+    background-color: var(--nav-glass) !important;
+    -webkit-backdrop-filter: blur();
+    backdrop-filter: blur(14px);
+    padding: 12px 30px;
+    font-family: 'Segoe UI', sans-serif;
+    transition: background 0.4s;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.navbar-brand {
+    color: var(--primary) !important;
+    font-size: 1.6rem;
+    letter-spacing: 1px;
+    transition: color 0.3s;
+}
+
+.navbar-brand:hover {
+    color: var(--hover) !important;
+}
+
+.navbar-nav .nav-link {
+    color: var(--text) !important;
+    margin-right: 15px;
+    font-weight: 500;
+    transition: color 0.3s, border-bottom 0.3s;
+}
+
+.navbar-nav .nav-link:hover {
+    color: var(--primary) !important;
+    border-bottom: 2px solid var(--primary);
+}
+
+.navbar-nav .nav-link.active {
+    font-weight: bold;
+    color: var(--primary) !important;
+}
+
+.form-control {
+    background-color: var(--input-bg);
+    border: 1px solid var(--input-border);
+    color: var(--text);
+    border-radius: 18px !important;
+}
+
+.form-control::placeholder {
+    color: #aaa;
+}
+
+.btn-outline-light {
+    border-color: var(--primary);
+    color: var(--primary);
+    padding: 2px;
+    border-radius: 18px !important;
+}
+
+.btn-outline-light:hover {
+    background-color: var(--primary);
+    color: #fff;
+    border-color: var(--primary);
+}
+
+.btn-toggle-theme {
+    background: transparent;
+    border: 2px solid var(--primary);
+    color: var(--primary);
+    border-radius: 50%;
+    width: 38px;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+}
+
+.btn-toggle-theme:hover {
+    background-color: var(--primary);
+    color: #fff;
+}
+
+.avatar {
+    border: 2px solid var(--primary);
+    width: 40px;
+    height: 40px;
+    transition: transform 0.2s ease;
+}
+
+.avatar:hover {
+    transform: scale(1.05);
+}
+
+.search-input {
+    background-color: var(--input-bg);
+    border: 1px solid var(--input-border);
+    color: var(--text);
+    border-radius: 6px;
+    padding: 6px 12px;
+    width: 200px;
+}
+
+.search-input::placeholder {
+    color: #aaa;
+}
+
+.btn-outline-search {
+    border-radius: 18px;
+    border-color: var(--primary);
+    color: var(--primary);
+    background-color: transparent;
+    transition: all 0.3s ease;
+}
+
+.btn-outline-search:hover {
+    background-color: var(--primary);
+    color: #fff;
+    border-color: var(--primary);
+}
+
+.navbar-brand img {
+    transition: transform 0.3s ease;
+    width: 60px;
+}
+
+.navbar-brand img:hover {
+    transform: scale(1.05);
+}
+
+/* Add these styles in your Navbar.css */
+.avatar {
+    border: 2px solid #fff;
+    /* Add border around avatar */
+    transition: transform 0.2s ease;
+}
+
+.avatar:hover {
+    transform: scale(1.1);
+    /* Slight zoom effect on hover */
+}
+
+.navbar .dropdown-menu {
+    min-width: 200px;
+    padding: 10px;
+}
+
+.navbar .dropdown-item {
+    padding: 10px;
+}
+
+.navbar .dropdown-item:hover {
+    background-color: #f0f0f0;
+    /* Light hover effect for items */
+}
+
+.navbar-toggler {
+    border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.navbar-toggler-icon {
+    background-color: #fff;
+}
